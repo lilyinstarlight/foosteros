@@ -12,8 +12,8 @@ lib.mkIf config.foosteros.profiles.ephemeral {
 
     requires = [ "initrd-root-device.target" ];
     after = [ "local-fs-pre.target" "initrd-root-device.target" ];
-    requiredBy = [ "initrd-root-fs.target" ];
     before = [ "sysroot.mount" ];
+    requiredBy = [ "initrd.target" ];
 
     unitConfig = {
       AssertPathExists = "/etc/initrd-release";
@@ -22,7 +22,6 @@ lib.mkIf config.foosteros.profiles.ephemeral {
 
     serviceConfig = {
       Type = "oneshot";
-      RemainAfterExit = true;
     };
 
     script = ''
