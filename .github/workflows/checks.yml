@@ -34,7 +34,7 @@ jobs:
     steps:
       - uses: samueldr/lix-gha-installer-action@v2026-06-15
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: ${{ inputs.cachix_cache_name }}
           extraPullNames: ${{ inputs.cachix_extra_cache_names }}
@@ -105,7 +105,7 @@ jobs:
         run: |
           sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: ${{ inputs.cachix_cache_name }}
           extraPullNames: ${{ inputs.cachix_extra_cache_names }}
