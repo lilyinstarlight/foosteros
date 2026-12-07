@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: samueldr/lix-gha-installer-action@v2026-06-15
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: foosteros
           extraPullNames: cosmic
@@ -71,7 +71,7 @@ jobs:
 
       - uses: samueldr/lix-gha-installer-action@v2026-06-15
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: foosteros
           extraPullNames: cosmic
@@ -120,7 +120,7 @@ jobs:
     steps:
       - uses: samueldr/lix-gha-installer-action@v2026-06-15
 
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: foosteros
           extraPullNames: cosmic
