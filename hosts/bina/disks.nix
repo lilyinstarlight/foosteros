@@ -48,6 +48,7 @@
               subvolumes = {
                 "root" = {
                   mountpoint = "/";
+                  mountOptions = [ "x-systemd.device-timeout=0" ];
                 };
                 "nix" = {
                   mountpoint = "/nix";
