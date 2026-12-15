@@ -22,11 +22,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796912355,
-        "narHash": "sha256-wqU68YYaaIq4x24qBe3IrlnOwxrB5DPYrHY2gbDIcWs=",
+        "lastModified": 1797255597,
+        "narHash": "sha256-JmALrym7jFLg1smW4prFfy1QQRjbe61HKHvqlVOuNlk=",
         "owner": "nix-community",
         "repo": "disko",
-        "rev": "e1bafa5eb173b5449fd61e5cb39ec175418fb15e",
+        "rev": "6a4d8dfe4ae5803b9a16c7312cd37376afe2cdcb",
         "type": "github"
       },
       "original": {
@@ -186,11 +186,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797205329,
-        "narHash": "sha256-XZA9g1FNMnDiaFuzKkoMKcE3u92FIczp+9GQcUVPNv0=",
+        "lastModified": 1797276248,
+        "narHash": "sha256-Furb1RulLpOz/8B5MnxqwSQwIxYCs7Nm24LBxZMN0+0=",
         "ref": "refs/heads/main",
-        "rev": "6dcc2526fff4f35695837eaa4f80b7b28f31af83",
-        "revCount": 19733,
+        "rev": "cd4100254381feb1df294d2aa3c08cdc49e34094",
+        "revCount": 19744,
         "type": "git",
         "url": "https://git.lix.systems/lix-project/lix"
       },
@@ -326,11 +326,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797176844,
-        "narHash": "sha256-1UCh4V8vr2l/OrYeVgwVdDHORYG0XsY0PHi1rqJRqpg=",
+        "lastModified": 1797267994,
+        "narHash": "sha256-pE17kWMafXLEPPWqnKJI7JBbLxuxdnA8SSkUrhmpEcs=",
         "owner": "oxalica",
         "repo": "rust-overlay",
-        "rev": "620b6d10bec8609fc1978eeab96076a56cbf8221",
+        "rev": "4740c1e9f7ac4f135d7944780e1e891f5605a9cd",
         "type": "github"
       },
       "original": {
