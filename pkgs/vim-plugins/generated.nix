@@ -9,12 +9,12 @@
 final: prev: {
   hexmode = buildVimPlugin {
     pname = "hexmode";
-    version = "0-unstable-2023-02-08";
+    version = "1.0.0";
     src = fetchFromGitHub {
       owner = "fidian";
       repo = "hexmode";
-      rev = "550cae65fdbd06d61d757dc6fe5a9be5be2e3ef4";
-      hash = "sha256-ZinEvATlAqR+nK1pxGBLZU+QvloCMvkUH6WEo5mP4io=";
+      tag = "1.0.0";
+      hash = "sha256-/zzvZKjop97INlvGe8xjar8r9Ecoax6YZQTFsqbvyRs=";
     };
     meta.homepage = "https://github.com/fidian/hexmode/";
     meta.hydraPlatforms = [ ];
