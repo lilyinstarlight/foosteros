@@ -987,7 +987,7 @@ lib.mkIf config.foosteros.profiles.sway {
     wrapperFeatures.gtk = true;
     extraPackages = with pkgs; [
       pulseaudio brightnessctl playerctl jq glib
-      swaybg swaylock-fprintd swayidle
+      swaybg swaylock swayidle
       kanshi i3status swaywsr mako rofi
       polkit-sway
       fooster-backgrounds colloid-gtk-theme-sway catppuccin-cursors-sway papirus-icon-theme sway-default-icon-theme
@@ -1011,7 +1011,7 @@ lib.mkIf config.foosteros.profiles.sway {
     enable = true;
     events = [
       { event = "before-sleep"; command = "${lib.getExe' pkgs.systemd "loginctl"} lock-session"; }
-      { event = "lock"; command = "${lib.getExe pkgs.swaylock-fprintd} -p -f -c 000000 --bs-hl-color 333333 --caps-lock-bs-hl-color 333333 --caps-lock-key-hl-color 333333 --font 'monospace' --font-size ${toString config.system.devices.monitorFontSize} --inside-color 222222 --inside-clear-color 222222 --inside-caps-lock-color 222222 --inside-ver-color 333333 --inside-wrong-color 222222 --key-hl-color f29bd4 --line-color 222222 --ring-color 222222 --ring-clear-color 333333 --ring-caps-lock-color 222222 --ring-ver-color 333333 --ring-wrong-color aa4444 --separator-color 222222 --text-color f29bd4 --text-clear-color f29bd4 --text-caps-lock-color f29bd4 --text-ver-color f29bd4 --text-wrong-color f29bd4"; }
+      { event = "lock"; command = "${lib.getExe pkgs.swaylock} -p -f -c 000000 --bs-hl-color 333333 --caps-lock-bs-hl-color 333333 --caps-lock-key-hl-color 333333 --font 'monospace' --font-size ${toString config.system.devices.monitorFontSize} --inside-color 222222 --inside-clear-color 222222 --inside-caps-lock-color 222222 --inside-ver-color 333333 --inside-wrong-color 222222 --key-hl-color f29bd4 --line-color 222222 --ring-color 222222 --ring-clear-color 333333 --ring-caps-lock-color 222222 --ring-ver-color 333333 --ring-wrong-color aa4444 --separator-color 222222 --text-color f29bd4 --text-clear-color f29bd4 --text-caps-lock-color f29bd4 --text-ver-color f29bd4 --text-wrong-color f29bd4"; }
       { event = "unlock"; command = "${lib.getExe' pkgs.procps "pkill"} --session \"$XDG_SESSION_ID\" -USR1 swaylock"; }
     ];
   };
