@@ -16,13 +16,13 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "awf-extended";
-  version = "4.2.0";
+  version = "4.3.0";
 
   src = fetchFromGitHub {
     owner = "luigifab";
     repo = "awf-extended";
     rev = "v${finalAttrs.version}";
-    sha256 = "sha256-Hma4pVBWb5hLxN+IQLTBIrTj1D4ZOn2dpoSbLuA1Jo0=";
+    sha256 = "sha256-m/PzygJawJeJaI1QmQdSPmDgmWhx62VghhdkXgg4Nx4=";
   };
 
   dontConfigure = true;
